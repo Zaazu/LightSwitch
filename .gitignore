@@ -1,0 +1,40 @@
+# WoW addon packaging & build outputs
+.release/
+dist/
+build/
+*.zip
+
+# Third-party libraries fetched via .pkgmeta externals
+Libs/
+
+# Local secrets & environment files (never commit CurseForge API tokens)
+.env
+.env.*
+!.env.example
+*.token
+
+# Lua, tooling & test artifacts
+.luacheckcache
+luac.out
+coverage/
+node_modules/
+*.log
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~

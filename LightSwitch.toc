@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: LightSwitch
+## Notes: Toggles custom Contrast, Brightness, and Gamma presets via slash commands or a LibDBIcon minimap button.
+## Author: Zaazu
+## Version: @project-version@
+## IconTexture: Interface\AddOns\LightSwitch\Media\Lightbulb_on.blp
+## SavedVariables: LightSwitchDB
+## OptionalDeps: LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0
+## X-Embeds: LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Locales\Base.lua
+LightSwitch.lua
