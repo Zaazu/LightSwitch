@@ -202,7 +202,8 @@ end
 -- @param enable (boolean): Target state
 -- @param isStartup (boolean): True when resuming state upon login/reload
 -- @param isManualOverride (boolean): True when triggered by CVAR_UPDATE override
-function ns:SetEnabled(enable, isStartup, isManualOverride)
+-- @param silent (boolean): True to suppress ON/OFF chat output
+function ns:SetEnabled(enable, isStartup, isManualOverride, silent)
     if not ns.db then
         return
     end
@@ -219,7 +220,9 @@ function ns:SetEnabled(enable, isStartup, isManualOverride)
         ns:ApplyCustomCVars()
         if not isStartup then
             SafePlaySound(ns.db.soundOn or SOUND_ON)
-            PrintMessage(L.MSG_ENABLED)
+            if not silent then
+                PrintMessage(L.MSG_ENABLED)
+            end
         end
     else
         ns.db.enabled = false
@@ -229,7 +232,7 @@ function ns:SetEnabled(enable, isStartup, isManualOverride)
         end
         if isManualOverride then
             PrintMessage(L.MSG_MANUAL_OVERRIDE)
-        elseif not isStartup then
+        elseif not isStartup and not silent then
             PrintMessage(L.MSG_DISABLED)
         end
     end
@@ -238,11 +241,11 @@ function ns:SetEnabled(enable, isStartup, isManualOverride)
     NotifyBlizzardSetting(SETTING_VAR.ENABLED)
 end
 
-function ns:ToggleAddon()
+function ns:ToggleAddon(silent)
     if not ns.db then
         return
     end
-    ns:SetEnabled(not ns.db.enabled, false, false)
+    ns:SetEnabled(not ns.db.enabled, false, false, silent)
 end
 
 function ns:SetContrast(value)
@@ -347,7 +350,7 @@ function ns:CreateMinimapButton()
                 return
             end
             if mouseButton == "LeftButton" then
-                ns:ToggleAddon()
+                ns:ToggleAddon(true)
             elseif mouseButton == "RightButton" then
                 ns:ToggleSettingsPanel()
             end
@@ -413,7 +416,7 @@ function ns:RegisterBlizzardSettings()
             end,
             function(value)
                 ns.isSyncingSettings = true
-                ns:SetEnabled(value, false, false)
+                ns:SetEnabled(value, false, false, true)
                 ns.isSyncingSettings = false
             end
         )
