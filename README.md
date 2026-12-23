@@ -8,7 +8,7 @@ A World of Warcraft Forever addon that toggles a custom **Contrast**, **Brightne
 
 ## Features
 
-- **Quick toggle:** Switch between your normal video settings and your custom LightSwitch preset with one click or a slash command (defaults: Contrast `83%`, Brightness `63%`, Gamma `1.1`).
+- **Quick toggle:** Switch between your normal video settings and your custom LightSwitch preset with one click or a slash.
 - **Automatic backup and restore:** Saves your current video settings before turning on and restores them when turned off. If you manually change Contrast, Brightness, or Gamma in-game while LightSwitch is active, it detects the change and turns itself off without overwriting your adjustment.
 - **Minimap button:** Shows ON/OFF lightbulb icons with switch sound effects.
   - **Left-click:** Toggle LightSwitch ON/OFF
