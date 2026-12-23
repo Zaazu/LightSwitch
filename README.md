@@ -23,9 +23,7 @@ A World of Warcraft Forever addon that toggles a custom **Contrast**, **Brightne
 
 ## Packaging and Libraries
 
-Third-party libraries (`LibStub`, `CallbackHandler-1.0`, `LibDataBroker-1.1`, `LibDBIcon-1.0`) are excluded from Git via `.gitignore` and fetched automatically through `.pkgmeta` `externals` during CurseForge or BigWigsMods packager builds.
-
-Source artwork lives in `assets/` and is excluded from release ZIPs via `.pkgmeta`. Once your CurseForge project is created, add `## X-Curse-Project-ID: <your-project-id>` to `LightSwitch.toc`.
+Release builds are packaged via `.pkgmeta`, which pulls in `LibStub`, `CallbackHandler-1.0`, `LibDataBroker-1.1`, and `LibDBIcon-1.0` as externals and excludes non-runtime files such as `assets/`.
 
 ## Attributions
 
