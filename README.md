@@ -4,7 +4,11 @@
 
 A World of Warcraft Forever addon that toggles a custom **Contrast**, **Brightness**, and **Gamma** preset via a minimap button or slash commands. It is designed for dark environments, playing at night, or anytime you want to quickly brighten or dim the game without manually readjusting your video sliders every time.
 
+![LightSwitch Before and After](assets/lightswitch-before-after.gif)
+
 > **Note:** It is normal for the game's interface (UI) to brighten or dim along with the world. This is a limitation of how the game applies Contrast, Brightness, and Gamma settings.
+
+![LightSwitch Before and After](assets/lightswitch-before-after.gif)
 
 ## Features
 
