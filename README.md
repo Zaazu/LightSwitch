@@ -1,6 +1,7 @@
-<img src="assets/Lightbulb_on.png" width="64" height="64" alt="LightSwitch">
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/zaazu)
 
-# LightSwitch
+
+# <img src="assets/Lightbulb_on.png" width="30" height="30" alt="LightSwitch"> LightSwitch
 
 A World of Warcraft Forever addon that toggles a custom **Contrast**, **Brightness**, and **Gamma** preset via a minimap button or slash commands. It is designed for dark environments, playing at night, or anytime you want to quickly brighten or dim the game without manually readjusting your video sliders every time.
 
